@@ -1,0 +1,6 @@
+{
+  "name": "Freelancer's Colony",
+  "description": "A comprehensive platform for independent professionals offering curated resources, digital products, education hub, content creation, and a thriving freelance community led by Michael Edet.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
